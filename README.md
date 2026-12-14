@@ -15,6 +15,8 @@ Ward-Beck Systems M901C, 1994|27. Wiki page: [M901C on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [1 topic](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [1996 - M901C - 14-281-02-001 - SA14-281 - INPUT AMPLIFIER - ASSEMBLY.wp](MANUALS/1996%20-%20M901C%20-%2014-281-02-001%20-%20SA14-281%20-%20INPUT%20AMPLIFIER%20-%20ASSEMBLY.wp) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
