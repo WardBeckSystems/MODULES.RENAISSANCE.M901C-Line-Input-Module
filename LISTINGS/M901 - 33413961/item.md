@@ -16,5 +16,5 @@ Worldwide Shipping!
 Original vintage WBS m901c input channels, nice visual condition, untested spares.
 Enjoy!
 
-![M901+M901C - Input Module - 33413961 - 01.jpg](<M901+M901C - Input Module - 33413961 - 01.jpg>)
-![M901+M901C - Input Module - 33413961 - 02.jpg](<M901+M901C - Input Module - 33413961 - 02.jpg>)
+![M901+M901C - Input Module - 33413961 - 01.jpg](<33413961 - 01.jpg>)
+![M901+M901C - Input Module - 33413961 - 02.jpg](<33413961 - 02.jpg>)
